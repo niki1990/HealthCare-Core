@@ -1,0 +1,42 @@
+@use './variables' as vars;
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.3;
+  color: vars.$text-primary;
+}
+
+h1 { font-size: vars.$font-size-h1; }
+h2 { font-size: vars.$font-size-h2; }
+h3 { font-size: vars.$font-size-h3; }
+h4 { font-size: vars.$font-size-h4; }
+
+p {
+  margin: 0 0 vars.$spacing-md;
+  color: vars.$text-secondary;
+}
+
+a {
+  color: vars.$primary;
+  text-decoration: none;
+  transition: color vars.$transition-fast;
+
+  &:hover {
+    color: vars.$primary-dark;
+  }
+
+  &:focus-visible {
+    outline: 2px solid vars.$primary;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+.text-primary { color: vars.$text-primary; }
+.text-secondary { color: vars.$text-secondary; }
+.text-disabled { color: vars.$text-disabled; }
+.text-success { color: vars.$success; }
+.text-warn { color: vars.$warn; }
+.text-info { color: vars.$info; }
+.text-warning { color: vars.$warning; }

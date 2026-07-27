@@ -1,0 +1,101 @@
+@use './variables' as vars;
+
+// Display
+.d-none { display: none !important; }
+.d-block { display: block !important; }
+.d-flex { display: flex !important; }
+.d-inline-flex { display: inline-flex !important; }
+.d-grid { display: grid !important; }
+
+// Flex
+.flex-row { flex-direction: row; }
+.flex-column { flex-direction: column; }
+.flex-wrap { flex-wrap: wrap; }
+.flex-1 { flex: 1; }
+.align-center { align-items: center; }
+.align-start { align-items: flex-start; }
+.align-end { align-items: flex-end; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.justify-end { justify-content: flex-end; }
+.gap-xs { gap: vars.$spacing-xs; }
+.gap-sm { gap: vars.$spacing-sm; }
+.gap-md { gap: vars.$spacing-md; }
+.gap-lg { gap: vars.$spacing-lg; }
+.gap-xl { gap: vars.$spacing-xl; }
+
+// Margin
+.m-0 { margin: 0; }
+.mt-sm { margin-top: vars.$spacing-sm; }
+.mt-md { margin-top: vars.$spacing-md; }
+.mt-lg { margin-top: vars.$spacing-lg; }
+.mb-sm { margin-bottom: vars.$spacing-sm; }
+.mb-md { margin-bottom: vars.$spacing-md; }
+.mb-lg { margin-bottom: vars.$spacing-lg; }
+.ml-auto { margin-left: auto; }
+.mr-auto { margin-right: auto; }
+
+// Padding
+.p-0 { padding: 0; }
+.p-sm { padding: vars.$spacing-sm; }
+.p-md { padding: vars.$spacing-md; }
+.p-lg { padding: vars.$spacing-lg; }
+.p-xl { padding: vars.$spacing-xl; }
+
+// Width
+.w-100 { width: 100%; }
+.w-auto { width: auto; }
+
+// Text alignment
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+// Font weight
+.fw-normal { font-weight: 400; }
+.fw-medium { font-weight: 500; }
+.fw-semibold { font-weight: 600; }
+.fw-bold { font-weight: 700; }
+
+// Cursor
+.cursor-pointer { cursor: pointer; }
+.cursor-default { cursor: default; }
+
+// Overflow
+.overflow-hidden { overflow: hidden; }
+.overflow-auto { overflow: auto; }
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// Visibility
+.visible { visibility: visible; }
+.invisible { visibility: hidden; }
+
+// Position
+.position-relative { position: relative; }
+.position-absolute { position: absolute; }
+.position-fixed { position: fixed; }
+
+// Border
+.border-0 { border: 0 !important; }
+.rounded { border-radius: vars.$border-radius-md; }
+.rounded-sm { border-radius: vars.$border-radius-sm; }
+.rounded-lg { border-radius: vars.$border-radius-lg; }
+
+// Shadow
+.shadow-none { box-shadow: none !important; }
+.shadow-sm { box-shadow: vars.$shadow-sm; }
+.shadow-md { box-shadow: vars.$shadow-md; }
+.shadow-lg { box-shadow: vars.$shadow-lg; }
+
+// Responsive hide/show
+@media (max-width: vars.$breakpoint-md - 1) {
+  .hide-mobile { display: none !important; }
+}
+
+@media (min-width: vars.$breakpoint-md) {
+  .hide-desktop { display: none !important; }
+}

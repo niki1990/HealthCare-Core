@@ -1,0 +1,102 @@
+@use './variables' as vars;
+
+// Responsive breakpoints
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == 'xs' {
+    @media (max-width: vars.$breakpoint-sm - 1) { @content; }
+  } @else if $breakpoint == 'sm' {
+    @media (min-width: vars.$breakpoint-sm) { @content; }
+  } @else if $breakpoint == 'md' {
+    @media (min-width: vars.$breakpoint-md) { @content; }
+  } @else if $breakpoint == 'lg' {
+    @media (min-width: vars.$breakpoint-lg) { @content; }
+  } @else if $breakpoint == 'xl' {
+    @media (min-width: vars.$breakpoint-xl) { @content; }
+  } @else if $breakpoint == 'xxl' {
+    @media (min-width: vars.$breakpoint-xxl) { @content; }
+  }
+}
+
+@mixin respond-below($breakpoint) {
+  @if $breakpoint == 'sm' {
+    @media (max-width: vars.$breakpoint-sm - 1) { @content; }
+  } @else if $breakpoint == 'md' {
+    @media (max-width: vars.$breakpoint-md - 1) { @content; }
+  } @else if $breakpoint == 'lg' {
+    @media (max-width: vars.$breakpoint-lg - 1) { @content; }
+  } @else if $breakpoint == 'xl' {
+    @media (max-width: vars.$breakpoint-xl - 1) { @content; }
+  }
+}
+
+// Flexbox helpers
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+// Card
+@mixin card($padding: vars.$spacing-lg) {
+  background: vars.$bg-card;
+  border-radius: vars.$border-radius-md;
+  box-shadow: vars.$shadow-sm;
+  padding: $padding;
+}
+
+// Truncate
+@mixin text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// Scrollbar
+@mixin custom-scrollbar {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: vars.$text-disabled;
+    border-radius: 3px;
+
+    &:hover {
+      background: vars.$text-secondary;
+    }
+  }
+}
+
+// Focus outline
+@mixin focus-outline {
+  outline: 2px solid vars.$primary;
+  outline-offset: 2px;
+}
+
+// Status badge
+@mixin status-badge($bg, $color) {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  font-size: vars.$font-size-sm;
+  font-weight: 500;
+  border-radius: 12px;
+  background-color: $bg;
+  color: $color;
+}

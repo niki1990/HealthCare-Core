@@ -1,0 +1,96 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Gateway/" />
+  <Folder Name="/src/Gateway/ApiGateway/">
+    <Project Path="src/Gateway/ApiGateway/HealthCare.ApiGateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/Appointment/" />
+  <Folder Name="/src/Services/Appointment/Appointment.API/">
+    <Project Path="src/Services/Appointment/Appointment.API/HealthCare.Appointment.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Appointment/Appointment.Application/">
+    <Project Path="src/Services/Appointment/Appointment.Application/HealthCare.Appointment.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Appointment/Appointment.Domain/">
+    <Project Path="src/Services/Appointment/Appointment.Domain/HealthCare.Appointment.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Appointment/Appointment.Infrastructure/">
+    <Project Path="src/Services/Appointment/Appointment.Infrastructure/HealthCare.Appointment.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Auth/" />
+  <Folder Name="/src/Services/Auth/Auth.API/">
+    <Project Path="src/Services/Auth/Auth.API/HealthCare.Auth.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Auth/Auth.Application/">
+    <Project Path="src/Services/Auth/Auth.Application/HealthCare.Auth.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Auth/Auth.Domain/">
+    <Project Path="src/Services/Auth/Auth.Domain/HealthCare.Auth.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Auth/Auth.Infrastructure/">
+    <Project Path="src/Services/Auth/Auth.Infrastructure/HealthCare.Auth.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Billing/" />
+  <Folder Name="/src/Services/Billing/Billing.API/">
+    <Project Path="src/Services/Billing/Billing.API/HealthCare.Billing.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Billing/Billing.Application/">
+    <Project Path="src/Services/Billing/Billing.Application/HealthCare.Billing.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Billing/Billing.Domain/">
+    <Project Path="src/Services/Billing/Billing.Domain/HealthCare.Billing.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Billing/Billing.Infrastructure/">
+    <Project Path="src/Services/Billing/Billing.Infrastructure/HealthCare.Billing.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Doctor/" />
+  <Folder Name="/src/Services/Doctor/Doctor.API/">
+    <Project Path="src/Services/Doctor/Doctor.API/HealthCare.Doctor.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Doctor/Doctor.Application/">
+    <Project Path="src/Services/Doctor/Doctor.Application/HealthCare.Doctor.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Doctor/Doctor.Domain/">
+    <Project Path="src/Services/Doctor/Doctor.Domain/HealthCare.Doctor.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Doctor/Doctor.Infrastructure/">
+    <Project Path="src/Services/Doctor/Doctor.Infrastructure/HealthCare.Doctor.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Notification/" />
+  <Folder Name="/src/Services/Notification/Notification.API/">
+    <Project Path="src/Services/Notification/Notification.API/HealthCare.Notification.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Notification/Notification.Application/">
+    <Project Path="src/Services/Notification/Notification.Application/HealthCare.Notification.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Notification/Notification.Domain/">
+    <Project Path="src/Services/Notification/Notification.Domain/HealthCare.Notification.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Notification/Notification.Infrastructure/">
+    <Project Path="src/Services/Notification/Notification.Infrastructure/HealthCare.Notification.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Patient/" />
+  <Folder Name="/src/Services/Patient/Patient.API/">
+    <Project Path="src/Services/Patient/Patient.API/HealthCare.Patient.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Patient/Patient.Application/">
+    <Project Path="src/Services/Patient/Patient.Application/HealthCare.Patient.Application.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Patient/Patient.Domain/">
+    <Project Path="src/Services/Patient/Patient.Domain/HealthCare.Patient.Domain.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Patient/Patient.Infrastructure/">
+    <Project Path="src/Services/Patient/Patient.Infrastructure/HealthCare.Patient.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/SharedKernel/">
+    <Project Path="src/SharedKernel/HealthCare.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/Auth.IntegrationTests/">
+    <Project Path="tests/Auth.IntegrationTests/HealthCare.Auth.IntegrationTests.csproj" />
+  </Folder>
+  <Folder Name="/tests/Auth.UnitTests/">
+    <Project Path="tests/Auth.UnitTests/HealthCare.Auth.UnitTests.csproj" />
+  </Folder>
+</Solution>

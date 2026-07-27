@@ -1,0 +1,42 @@
+@use './variables' as vars;
+
+:root {
+  --color-primary: #{vars.$primary};
+  --color-primary-light: #{vars.$primary-light};
+  --color-primary-dark: #{vars.$primary-dark};
+  --color-accent: #{vars.$accent};
+  --color-warn: #{vars.$warn};
+  --color-success: #{vars.$success};
+  --color-info: #{vars.$info};
+  --color-warning: #{vars.$warning};
+  --text-primary: #{vars.$text-primary};
+  --text-secondary: #{vars.$text-secondary};
+  --bg-primary: #{vars.$bg-primary};
+  --bg-secondary: #{vars.$bg-secondary};
+  --bg-card: #{vars.$bg-card};
+  --bg-hover: #{vars.$bg-hover};
+  --border-color: #{vars.$border-color};
+  --sidebar-width: #{vars.$sidebar-width};
+  --sidebar-collapsed-width: #{vars.$sidebar-collapsed-width};
+  --header-height: #{vars.$header-height};
+  --shadow-sm: #{vars.$shadow-sm};
+  --shadow-md: #{vars.$shadow-md};
+}
+
+body.dark-theme {
+  --text-primary: #{vars.$dark-text-primary};
+  --text-secondary: #{vars.$dark-text-secondary};
+  --bg-primary: #{vars.$dark-bg-primary};
+  --bg-secondary: #{vars.$dark-bg-secondary};
+  --bg-card: #{vars.$dark-bg-card};
+  --bg-hover: rgba(255, 255, 255, 0.08);
+  --border-color: #424242;
+
+  .mat-mdc-card {
+    background-color: var(--bg-card);
+  }
+
+  .mat-toolbar {
+    background-color: var(--bg-secondary);
+  }
+}

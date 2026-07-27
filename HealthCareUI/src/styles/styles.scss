@@ -1,0 +1,20 @@
+@use './variables' as vars;
+@use './mixins' as mix;
+@use './typography';
+@use './reset';
+@use './utilities';
+@use './theme';
+@use './layout';
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: vars.$font-family-base;
+  font-size: vars.$font-size-base;
+  line-height: 1.5;
+  color: vars.$text-primary;
+  background-color: vars.$bg-primary;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

@@ -1,0 +1,66 @@
+export const APP_CONSTANTS = {
+  APP_NAME: 'HealthCare EMR',
+  DATE_FORMAT: 'yyyy-MM-dd',
+  DATE_TIME_FORMAT: 'yyyy-MM-dd HH:mm:ss',
+  DISPLAY_DATE_FORMAT: 'MMM dd, yyyy',
+  DISPLAY_DATE_TIME_FORMAT: 'MMM dd, yyyy hh:mm a',
+  TIME_FORMAT: 'HH:mm',
+  DISPLAY_TIME_FORMAT: 'hh:mm a',
+  CURRENCY: 'USD',
+  LOCALE: 'en-US',
+  DEBOUNCE_TIME: 300,
+  AUTO_SAVE_INTERVAL: 30000,
+  MAX_FILE_SIZE_MB: 10,
+  ALLOWED_FILE_TYPES: ['image/jpeg', 'image/png', 'image/gif', 'application/pdf'],
+  TABLE: {
+    DEFAULT_PAGE_SIZE: 20,
+    PAGE_SIZE_OPTIONS: [10, 20, 50, 100],
+    MAX_EXPORT_ROWS: 10000,
+  },
+  SESSION: {
+    TIMEOUT_MINUTES: 30,
+    WARNING_BEFORE_TIMEOUT_MINUTES: 5,
+    ACTIVITY_CHECK_INTERVAL: 60000,
+  },
+  PASSWORD: {
+    MIN_LENGTH: 8,
+    MAX_LENGTH: 128,
+    REQUIRE_UPPERCASE: true,
+    REQUIRE_LOWERCASE: true,
+    REQUIRE_NUMBER: true,
+    REQUIRE_SPECIAL: true,
+  },
+  TOAST: {
+    DURATION: 5000,
+    SUCCESS_DURATION: 3000,
+    ERROR_DURATION: 8000,
+  },
+} as const;
+
+export const STORAGE_KEYS = {
+  ACCESS_TOKEN: 'hc_access_token',
+  REFRESH_TOKEN: 'hc_refresh_token',
+  TOKEN_EXPIRES: 'hc_token_expires',
+  USER: 'hc_user',
+  THEME: 'hc_theme',
+  SIDEBAR_COLLAPSED: 'hc_sidebar_collapsed',
+  LANGUAGE: 'hc_language',
+  LAST_ACTIVITY: 'hc_last_activity',
+  REMEMBER_ME: 'hc_remember_me',
+} as const;
+
+export const VALIDATION_MESSAGES: Record<string, string> = {
+  required: 'This field is required',
+  email: 'Please enter a valid email address',
+  minlength: 'Minimum length is {0} characters',
+  maxlength: 'Maximum length is {0} characters',
+  min: 'Minimum value is {0}',
+  max: 'Maximum value is {0}',
+  pattern: 'Invalid format',
+  passwordMismatch: 'Passwords do not match',
+  invalidPhone: 'Please enter a valid phone number',
+  invalidDate: 'Please enter a valid date',
+  futureDate: 'Date cannot be in the future',
+  pastDate: 'Date cannot be in the past',
+  invalidAge: 'Age must be between 0 and 150',
+} as const;
